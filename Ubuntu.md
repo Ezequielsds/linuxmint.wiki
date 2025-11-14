@@ -1,4 +1,4 @@
-O Ubuntu Linux Desktop 24.04 é a versão LTS (Long Term Support) lançada em 2024 do sistema operacional Ubuntu — uma das distribuições Linux mais populares do mundo.
+# O Ubuntu Linux Desktop 24.04 é a versão LTS (Long Term Support) lançada em 2024 do sistema operacional Ubuntu — uma das distribuições Linux mais populares do mundo.
 
 Aqui vai uma explicação objetiva e clara:
 
